@@ -38,7 +38,7 @@ npm run format:check
 npm run design:lint
 ```
 
-- `test` lance les tests unitaires et de composants avec Vitest / Testing Library.
+- `npm test` lance les deux projets Vitest. Pour cibler les tests unitaires sous Node, utiliser `npm test -- --project unit`. Les tests de composants utilisent jsdom et Testing Library avec `npm test -- --project component`.
 - `build` compile l'application de production ; il ne démarre pas de serveur.
 - `format:check` vérifie le formatage sans modifier les fichiers.
 - `design:lint` valide le `DESIGN.md` situé à la racine avec le CLI Google local.
